@@ -1,0 +1,4 @@
+streamlit>=1.51,<2
+tiktoken>=0.8,<1
+requests>=2.32,<3
+python-dotenv>=1,<2

@@ -52,21 +52,7 @@ OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
 
 ## Data flow
 
-```mermaid
-flowchart LR
-    C[Synthetic conversations] --> S[Session transcripts]
-    S --> E[Extracted facts with session IDs]
-    E --> F[All facts]
-    S --> H[Full history]
-    E --> R[Query matching facts]
-    R --> L[Matched facts and source sessions]
-    S --> L
-    F --> A[Shared answering engine]
-    H --> A
-    L --> A
-    A --> V[Verify decision and original quotations]
-    V --> UI[Compare evidence and input tokens]
-```
+![Three views of the same sessions are compared on decision accuracy, source quotations and input cost.](docs/architecture.svg)
 
 ## Code map
 

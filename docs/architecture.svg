@@ -1,50 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="806" viewBox="0 0 960 806" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="976" viewBox="0 0 960 976" role="img" aria-labelledby="title description">
   <title id="title">Three views of the same sessions are compared on decision accuracy, source quotations and input cost.</title>
   <desc id="description">Keep the original transcripts and attach a session ID to each extracted fact. Give the same answering engine all facts, the full history or just the matching facts and their source sessions. Compare the resulting decisions, quoted evidence and input token counts.</desc>
-  <defs>
-    <style>
-      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
-      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
-      .neutral {color:var(--line)} .ink {color:var(--end)}
-      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
-      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
-      .return {stroke-dasharray:7 7}
-      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
-      .well {fill:currentColor;fill-opacity:.1}
-      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
-      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
-      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
-      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
-      @media (prefers-color-scheme:dark) {
-        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
-        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
-      }
-    </style>
-    <g id="note" class="glyph"><path d="M8 6h32v26H22L8 43ZM15 15h18M15 23h12"/></g>
-    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
-    <g id="db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
-    <g id="doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
-    <g id="search" class="glyph"><circle cx="20" cy="20" r="15"/><path d="M31 31l13 13M13 21l4 4 10-11"/></g>
-    <g id="join" class="glyph"><circle cx="10" cy="8" r="5"/><circle cx="24" cy="40" r="5"/><circle cx="38" cy="8" r="5"/><path d="M10 13c0 12 14 7 14 22m14-22c0 12-14 7-14 22"/></g>
-    <g id="shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
-    <g id="bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
-  </defs>
-  <rect class="page outline" x="1" y="1" width="958" height="804" rx="24"/>
-  <g class="neutral"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M480 227V236q0 10 -10 10H214q-10 0 -10 10V261" class="line"/><path d="M198 257h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M480 227V261" class="line"/><path d="M474 257h12l-6 10Z" fill="currentColor"/></g>
-  <g class="violet"><path d="M480 227V236q0 10 10 10H746q10 0 10 10V261" class="line"/><path d="M750 257h12l-6 10Z" fill="currentColor"/></g>
-  <g class="green"><path d="M204 425V434q0 10 10 10H470q10 0 10 10V459" class="line"/><path d="M474 455h12l-6 10Z" fill="currentColor"/></g>
-  <g class="blue"><path d="M480 425V459" class="line"/><path d="M474 455h12l-6 10Z" fill="currentColor"/></g>
-  <g class="violet"><path d="M756 425V434q0 10 -10 10H490q-10 0 -10 10V459" class="line"/><path d="M474 455h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 557V591" class="line"/><path d="M474 587h12l-6 10Z" fill="currentColor"/></g>
-  <g class="neutral"><path d="M480 669V703" class="line"/><path d="M474 699h12l-6 10Z" fill="currentColor"/></g>
-  <g class="ink"><rect class="box" x="162" y="26" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="60" r="27"/><use xlink:href="#note" transform="translate(191 43) scale(0.71)"/><text x="511" y="68" class="main" font-size="25" >Collect synthetic session transcripts</text></g>
-  <g class="green"><rect class="box" x="95" y="138" width="770" height="88" rx="16"/><circle class="well" cx="141" cy="182" r="27"/><use xlink:href="#list" transform="translate(124 165) scale(0.71)"/><text x="511" y="178" class="title" font-size="23" >Preserve the sessions and extract facts</text><text x="511" y="204" class="body" font-size="19" >Attach a source session ID to each fact. Compare three input strategies.</text></g>
-  <g class="green"><rect class="box" x="75" y="270" width="258" height="154" rx="16"/><use xlink:href="#db" transform="translate(186 284) scale(0.75)"/><text x="204" y="351" class="mini" font-size="21" >All facts</text><text x="204" y="377" class="body" font-size="19" >Pass every extracted fact</text><text x="204" y="401" class="body" font-size="19" >to the answering engine.</text></g>
-  <g class="blue"><rect class="box" x="351" y="270" width="258" height="154" rx="16"/><use xlink:href="#doc" transform="translate(462 284) scale(0.75)"/><text x="480" y="351" class="mini" font-size="21" >Full history</text><text x="480" y="377" class="body" font-size="19" >Use the original session</text><text x="480" y="401" class="body" font-size="19" >transcripts in full.</text></g>
-  <g class="violet"><rect class="box" x="627" y="270" width="258" height="154" rx="16"/><use xlink:href="#search" transform="translate(738 284) scale(0.75)"/><text x="756" y="351" class="mini" font-size="21" >Matched sources</text><text x="756" y="377" class="body" font-size="19" >Find matching facts and</text><text x="756" y="401" class="body" font-size="19" >their source sessions.</text></g>
-  <g class="blue"><rect class="box" x="128" y="468" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="512" r="27"/><use xlink:href="#join" transform="translate(157 495) scale(0.71)"/><text x="511" y="508" class="title" font-size="23" >Answer the same question</text><text x="511" y="534" class="body" font-size="19" >Use a shared answering engine for all three views.</text></g>
-  <g class="green"><rect class="box" x="128" y="600" width="704" height="68" rx="16"/><circle class="well" cx="174" cy="634" r="27"/><use xlink:href="#shield" transform="translate(157 617) scale(0.71)"/><text x="511" y="642" class="title" font-size="23" >Verify decisions and source quotations</text></g>
-  <g class="ink"><rect class="box" x="162" y="712" width="636" height="68" rx="34"/><circle class="well" cx="208" cy="746" r="27"/><use xlink:href="#bars" transform="translate(191 729) scale(0.71)"/><text x="511" y="754" class="main" font-size="23.9" >Compare the evidence and input token counts</text></g>
+  <style>
+    text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; font-weight: 700; letter-spacing: -.3px; }
+    .hero { fill: currentColor; font-weight: 700; letter-spacing: -.6px; }
+    .detail { fill: #c0cfe2; font-weight: 400; letter-spacing: 0; }
+    .inverse { fill: #10213a; }
+    .label { fill: currentColor; font-weight: 600; letter-spacing: 0; }
+    .line,.glyph { fill: none; stroke: currentColor; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+    .return { stroke-dasharray: 8 8; }
+    .inverse.detail { fill: #253c59; }
+    .page { fill: #101b2a; } .tag {fill: currentColor;}
+  </style>
+  <rect x="1" y="1" width="958" height="974" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <g color="#c1d4ea"><path d="M480 95V129" class="line"/><path d="M474 125h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M480 227V236q0 10 -10 10H214q-10 0 -10 10V261" class="line"/><path d="M198 257h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 227V261" class="line"/><path d="M474 257h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 227V236q0 10 10 10H746q10 0 10 10V261" class="line"/><path d="M750 257h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#57e0cb"><path d="M204 510V519q0 10 10 10H470q10 0 10 10V544" class="line"/><path d="M474 540h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M480 510V544" class="line"/><path d="M474 540h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#8eb5ff"><path d="M756 510V519q0 10 -10 10H490q-10 0 -10 10V544" class="line"/><path d="M474 540h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 642V676" class="line"/><path d="M474 672h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#c1d4ea"><path d="M480 839V873" class="line"/><path d="M474 869h12l-6 10Z" fill="currentColor"/></g>
+  <g color="#dae8fa"><rect x="162" y="26" width="636" height="68" rx="34" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(189 41) scale(0.950)" stroke="#12b69e" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="68" class="inverse" font-size="25.7">Collect synthetic session transcripts</text></g>
+  <g color="#57e0cb"><rect x="95" y="138" width="770" height="88" rx="15" fill="#103633" stroke="#347d74" stroke-width="1.7"/><text x="480" y="178" class="main" font-size="23.7">Preserve the sessions and extract facts</text><text x="480" y="204" class="detail" font-size="19.4">Attach a source session ID to each fact. Compare three input strategies.</text></g>
+  <g color="#57e0cb"><g transform="translate(85 407.33) scale(0.9917)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18v43c0 17 60 17 60 0V18M11 31c0 16 60 16 60 0M11 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="41" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M23 55h4" stroke-width="3" opacity="0.9"/><path d="M90 18v43c0 17 60 17 60 0V18M90 31c0 16 60 16 60 0M90 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="120" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M102 55h4" stroke-width="3" opacity="0.9"/><path d="M169 18v43c0 17 60 17 60 0V18M169 31c0 16 60 16 60 0M169 46c0 16 60 16 60 0" fill="currentColor" fill-opacity=".08" stroke-opacity=".35"/><ellipse cx="199" cy="18" rx="30" ry="12" fill="currentColor" fill-opacity=".20"/><path d="M181 55h4" stroke-width="3" opacity="0.9"/></g></g><text x="204" y="318" class="hero" font-size="24">All facts</text><text x="204" y="344" class="detail" font-size="19.4">Pass every extracted fact</text><text x="204" y="368" class="detail" font-size="19.4">to the answering engine.</text></g>
+  <g color="#8eb5ff"><g transform="translate(361 407.33) scale(0.9917)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="25" y="6" width="166" height="47" rx="6" fill="#101b2a"/><rect x="37" y="16" width="166" height="47" rx="6" fill="#101b2a"/><rect x="49" y="26" width="166" height="47" rx="6" fill="#101b2a"/><path d="M65 39h69" stroke-width="3" opacity="1.0"/><path d="M65 49h107" stroke-width="3" opacity="0.8"/><path d="M65 59h92" stroke-width="3" opacity="0.6"/><circle cx="194" cy="41" r="6" fill="#101b2a"/></g></g><text x="480" y="318" class="hero" font-size="24">Full history</text><text x="480" y="344" class="detail" font-size="19.4">Use the original session</text><text x="480" y="368" class="detail" font-size="19.4">transcripts in full.</text></g>
+  <g color="#8eb5ff"><g transform="translate(637 407.33) scale(0.9917)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="93" cy="40" r="34" fill="#57e0cb" stroke="#57e0cb" fill-opacity=".15" stroke-width="3"/><circle cx="147" cy="40" r="34" fill="#8eb5ff" stroke="#8eb5ff" fill-opacity=".15" stroke-width="3"/><circle cx="85" cy="28" r="4" fill="currentColor" stroke="none"/><circle cx="96" cy="51" r="4" fill="currentColor" stroke="none"/><circle cx="155" cy="48" r="4" fill="currentColor" stroke="none"/><circle cx="151" cy="26" r="4" fill="currentColor" stroke="none"/></g></g><text x="756" y="318" class="hero" font-size="24">Matched sources</text><text x="756" y="344" class="detail" font-size="19.4">Find matching facts and</text><text x="756" y="368" class="detail" font-size="19.4">their source sessions.</text></g>
+  <g color="#8eb5ff"><rect x="128" y="553" width="704" height="88" rx="15" fill="#192e50" stroke="#466a9d" stroke-width="1.7"/><text x="480" y="593" class="main" font-size="23.7">Answer the same question</text><text x="480" y="619" class="detail" font-size="19.4">Use a shared answering engine for all three views.</text></g>
+  <g color="#57e0cb"><g transform="translate(345 746) scale(1.1250)" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40H228" stroke-opacity=".45"/><circle cx="34" cy="40" r="18" fill="#101b2a"/><path d="M26 40l6 6 11-13" stroke-width="3"/><circle cx="120" cy="40" r="18" fill="#101b2a"/><path d="M112 40l6 6 11-13" stroke-width="3"/><circle cx="206" cy="40" r="18" fill="#101b2a"/><path d="M198 40l6 6 11-13" stroke-width="3"/></g></g><text x="480" y="723" class="hero" font-size="26">Verify decisions and source quotations</text></g>
+  <g color="#dae8fa"><rect x="162" y="882" width="636" height="68" rx="34" fill="#dae8fa" stroke="#dae8fa" stroke-width="1.7"/><g transform="translate(189 897) scale(0.950)" stroke="#3e71bf" fill="none" stroke-linecap="round" stroke-width="3.7"><path d="M3 16v8m7-15v22m7-27v32m7-23v14m7-20v26m7-18v10"/></g><text x="518" y="924" class="inverse" font-size="23.33">Compare the evidence and input token counts</text></g>
 </svg>
